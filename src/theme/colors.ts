@@ -1,0 +1,81 @@
+/**
+ * BEST APP — THE GODDESS EXPERIENCE
+ * Color system: luxurious, feminine, elegant
+ */
+
+export const colors = {
+  plum: {
+    50: '#F9F5F9',
+    100: '#F0E6F0',
+    200: '#E0CDE0',
+    300: '#C9A9C9',
+    400: '#A87BA8',
+    500: '#8B5A8B',
+    600: '#6B3D6B',
+    700: '#4A2A4A',
+    800: '#2D1B2E',
+    900: '#1A101B',
+  },
+  lavender: {
+    50: '#F8F6FC',
+    100: '#EDE8F8',
+    200: '#D9CFF0',
+    300: '#BFADE3',
+    400: '#A48DD4',
+    500: '#8B6FC0',
+    600: '#6F54A3',
+    700: '#564086',
+    800: '#3D2E64',
+    900: '#2A1F45',
+  },
+  rose: {
+    50: '#FDF6F7',
+    100: '#F9E8EB',
+    200: '#F2D0D6',
+    300: '#E8B0BA',
+    400: '#D98A98',
+    500: '#C46B7A',
+    600: '#A84D5C',
+    700: '#8A3A47',
+    800: '#6B2C37',
+    900: '#4A1E26',
+  },
+  ivory: {
+    50: '#FFFEFB',
+    100: '#FDF9F3',
+    200: '#F9F0E4',
+    300: '#F2E4D0',
+    400: '#E8D4B8',
+    500: '#D9C09A',
+  },
+  champagne: {
+    50: '#FBF8F0',
+    100: '#F5EEDC',
+    200: '#EBDCB8',
+    300: '#DDC88E',
+    400: '#C9AD66',
+    500: '#B8954A',
+    600: '#9A7A3A',
+    700: '#7A5F2E',
+    800: '#5A4522',
+    900: '#3A2D16',
+  },
+  charcoal: {
+    50: '#F7F7F8',
+    100: '#ECECEF',
+    200: '#D5D5DB',
+    300: '#B0B0BA',
+    400: '#858592',
+    500: '#6A6A78',
+    600: '#555560',
+    700: '#45454E',
+    800: '#3A3A41',
+    900: '#2C2C31',
+  },
+  success: '#4A9B6E',
+  warning: '#D4A017',
+  error: '#C45C5C',
+  info: '#5B8BC4',
+} as const;
+
+export type ColorToken = typeof colors;
