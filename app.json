@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "Best App — Goddess",
+    "slug": "best-app-goddess",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "bestapp",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#2D1B2E"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.bestapp.goddess",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Best App needs camera access to photograph meals for AI nutrition analysis.",
+        "NSPhotoLibraryUsageDescription": "Best App needs photo library access to select meal photos.",
+        "NSMicrophoneUsageDescription": "Best App needs microphone access for voice food logging and AI coach conversations."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#2D1B2E"
+      },
+      "package": "com.bestapp.goddess"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
